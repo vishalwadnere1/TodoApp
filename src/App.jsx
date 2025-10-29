@@ -9,7 +9,7 @@ import doneIcon from "./assets/check-mark-button.png";
 
 const oldTasks = localStorage.getItem("tasks");
 console.log(oldTasks);
-
+console.log('testing this')
 const App = () => {
     const [tasks, setTasks] = useState(JSON.parse(oldTasks) || []);
 
